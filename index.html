@@ -2,101 +2,230 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8" />
-  <title>FarEast CTF 2025</title>
+  <title>FarEast CTF 2025 — школьный и студенческий CTF на Дальнем Востоке</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="hero">
-    <div class="container">
-      <h1>FarEast CTF 2025</h1>
-      <p class="subtitle">
-        Межрегиональные командные соревнования по информационной безопасности для школьников и студентов.
-      </p>
-      <p class="info">
-        Хабаровск · форматы: online отбор + очный финал
-      </p>
-      <div class="hero-buttons">
-        <a href="#register" class="btn primary">Зарегистрироваться</a>
-        <a href="#about" class="btn secondary">Подробнее</a>
+  <div class="terminal">
+    <div class="terminal-header">
+      <div class="terminal-dots">
+        <span class="terminal-dot red"></span>
+        <span class="terminal-dot yellow"></span>
+        <span class="terminal-dot green"></span>
+      </div>
+      <span class="terminal-title">ust@fareast-ctf: ~ /landing/index.html</span>
+    </div>
+
+    <div class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-kicker">ctf / cybersport / education</div>
+          <h1 class="hero-title">
+            FarEast <span>CTF&nbsp;2025</span>
+          </h1>
+          <p class="hero-subtitle">
+            Командные соревнования по информационной безопасности для школьников и студентов
+            Дальнего Востока и не только. Формат — jeopardy, много практики и немного боли.
+          </p>
+
+          <p class="hero-meta">
+            <strong>Отбор:</strong> online · <strong>Финал:</strong> офлайн, Хабаровск ·
+            команды по 3–5 человек
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#register" class="btn btn-primary">[ join_ctf ]</a>
+            <a href="#about" class="btn btn-secondary">cat about.txt</a>
+            <a href="#rules" class="btn btn-outlined">less rules.md</a>
+          </div>
+        </div>
+
+        <aside class="hero-side">
+          <div class="hero-side-title">/status</div>
+          <ul>
+            <li>
+              <label>Регистрация:</label>
+              <span>open</span>
+            </li>
+            <li>
+              <label>Уровень:</label>
+              <span>новички / middle</span>
+            </li>
+            <li>
+              <label>Формат:</label>
+              <span>online + offline</span>
+            </li>
+            <li>
+              <label>Направления:</label>
+              <span>web · pwn · crypto · forensics · misc</span>
+            </li>
+          </ul>
+
+          <div class="hero-side-title">/countdown</div>
+          <div class="timer" id="timer">
+            calculating time to start...
+          </div>
+        </aside>
       </div>
     </div>
-  </header>
 
-  <main>
     <section id="about" class="section">
       <div class="container">
-        <h2>О соревновании</h2>
+        <div class="section-header">
+          <span class="section-label">section 01</span>
+          <h2 class="section-title">О соревновании</h2>
+        </div>
         <p>
-          FarEast CTF — открытые командные соревнования по информационной безопасности
-          для школьников и студентов Дальнего Востока и не только.
+          FarEast CTF — это образовательный CTF-турнир, который собирает школьников и
+          студентов, интересующихся информационной безопасностью, реверсом и программированием.
+          Никаких «олимпиадных» задач — только реальные сценарии и практические навыки.
         </p>
         <ul>
-          <li>Формат: jeopardy (task-based)</li>
-          <li>Команда: до 4–5 человек</li>
-          <li>Онлайн отбор + очный финал в Хабаровске</li>
+          <li>формат: jeopardy (много независимых задач разных категорий);</li>
+          <li>участники: школьники 8–11 классов и студенты СПО/вузов;</li>
+          <li>команда: 3–5 человек, один участник — только в одной команде;</li>
+          <li>онлайн отбор → офлайн финал в Хабаровске.</li>
         </ul>
       </div>
     </section>
 
-    <section id="schedule" class="section section-alt">
+    <section id="schedule" class="section">
       <div class="container">
-        <h2>Расписание</h2>
-        <ul>
-          <li><strong>Регистрация:</strong> до 01.10.2025</li>
-          <li><strong>Отборочный этап:</strong> 04–05.10.2025 (online)</li>
-          <li><strong>Финал:</strong> 25.10.2025 (очно, Хабаровск)</li>
-        </ul>
+        <div class="section-header">
+          <span class="section-label">section 02</span>
+          <h2 class="section-title">Расписание</h2>
+        </div>
+
+        <p>Черновой план — потом можно проставить реальные даты.</p>
+
+        <div class="schedule-grid">
+          <div class="schedule-card">
+            <div class="schedule-tag">регистрация</div>
+            <div class="schedule-date">до 01.10.2025</div>
+            <div class="schedule-note">подача заявок от команд в онлайн-форме</div>
+          </div>
+          <div class="schedule-card">
+            <div class="schedule-tag">отборочный этап</div>
+            <div class="schedule-date">04–05.10.2025</div>
+            <div class="schedule-note">онлайн, 24 часа, платформа CTF</div>
+          </div>
+          <div class="schedule-card">
+            <div class="schedule-tag">финал</div>
+            <div class="schedule-date">25.10.2025</div>
+            <div class="schedule-note">очный финал в Хабаровске для топ-команд</div>
+          </div>
+        </div>
       </div>
     </section>
 
     <section id="rules" class="section">
       <div class="container">
-        <h2>Правила</h2>
-        <p>Кратко опиши основные правила. Полный регламент можно выложить PDF-файлом.</p>
-        <ul>
-          <li>Запрещены атаки на инфраструктуру, не связанную с CTF.</li>
-          <li>Запрещен DDoS и помехи другим командам.</li>
-          <li>Один участник — только в одной команде.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="sponsors" class="section section-alt">
-      <div class="container">
-        <h2>Спонсоры и партнёры</h2>
-        <p>Здесь будут логотипы компаний-партнёров.</p>
-        <div class="logos">
-          <!-- <img src="img/sponsor1.png" alt="Sponsor 1" /> -->
+        <div class="section-header">
+          <span class="section-label">section 03</span>
+          <h2 class="section-title">Правила</h2>
         </div>
+        <p>
+          Здесь краткая версия. Полный регламент можно будет выложить отдельным PDF
+          и дать ссылку.
+        </p>
+        <ul>
+          <li>запрещены атаки на инфраструктуру, не относящуюся к CTF;</li>
+          <li>запрещены DDoS, спам и помехи другим командам;</li>
+          <li>обсуждение флагов с другими командами = дисквалификация;</li>
+          <li>флаги вида <code>FECTF{...}</code>, точный формат будет в описании задач;</li>
+          <li>решение задач после окончания раунда в зачёт не идёт.</li>
+        </ul>
       </div>
     </section>
 
     <section id="register" class="section">
       <div class="container">
-        <h2>Регистрация</h2>
-        <p>
-          Соберите команду и заполните форму регистрации.
-        </p>
-        <a href="https://example.com/registration-form" class="btn primary" target="_blank">
-          Открыть форму регистрации
-        </a>
+        <div class="section-header">
+          <span class="section-label">section 04</span>
+          <h2 class="section-title">Регистрация команды</h2>
+        </div>
+
+        <div class="register-panel">
+          <p class="type-line">
+            $ ./register_team.sh --school --students --max-members 5
+          </p>
+          <p>
+            Соберите команду, придумайте название и заполните форму регистрации.
+            После модерации заявка появится в списке участников.
+          </p>
+          <p>
+            <a
+              class="btn btn-primary"
+              href="https://example.com/registration-form"
+              target="_blank"
+              >открыть форму регистрации</a
+            >
+          </p>
+          <p class="register-meta">
+            * ссылку на реальную форму (Google Forms, Yandex, собственная платформа) можно будет
+            подставить позже.
+          </p>
+        </div>
       </div>
     </section>
 
-    <section id="contacts" class="section section-alt">
+    <section id="contacts" class="section">
       <div class="container">
-        <h2>Контакты</h2>
-        <p>Email оргкомитета: <a href="mailto:org@fareastctf.ru">org@fareastctf.ru</a></p>
-        <p>Telegram-канал: <a href="https://t.me/yourchannel" target="_blank">@yourchannel</a></p>
+        <div class="section-header">
+          <span class="section-label">section 05</span>
+          <h2 class="section-title">Контакты оргкомитета</h2>
+        </div>
+        <div class="contact-list">
+          <p>
+            Email: <a href="mailto:org@fareast-ctf.ru">org@fareast-ctf.ru</a>
+          </p>
+          <p>
+            Telegram-канал: <a href="https://t.me/yourchannel" target="_blank">@yourchannel</a>
+          </p>
+          <p>
+            Чат участников: <a href="https://t.me/yourchat" target="_blank">t.me/yourchat</a>
+          </p>
+        </div>
       </div>
     </section>
-  </main>
+  </div>
 
   <footer class="footer">
-    <div class="container">
-      <p>© FarEast CTF 2025</p>
-    </div>
+    <span>© FarEast CTF 2025</span>
+    <span>Made on Kali · hosted on GitHub Pages</span>
   </footer>
+
+  <script>
+    // Простой таймер до условной даты старта
+    const targetDate = new Date("2025-10-04T09:00:00+09:00"); // можно поменять под реальное время
+    const timerEl = document.getElementById("timer");
+
+    function updateTimer() {
+      const now = new Date();
+      const diff = targetDate - now;
+
+      if (diff <= 0) {
+        timerEl.textContent = "status: running — good luck, have fun!";
+        return;
+      }
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const minutes = Math.floor((diff / (1000 * 60)) % 60);
+
+      timerEl.textContent =
+        "time_to_qual: " +
+        String(days).padStart(2, "0") +
+        "d " +
+        String(hours).padStart(2, "0") +
+        "h " +
+        String(minutes).padStart(2, "0") +
+        "m";
+    }
+
+    updateTimer();
+    setInterval(updateTimer, 60000);
+  </script>
 </body>
 </html>
